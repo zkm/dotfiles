@@ -132,7 +132,7 @@ alias gd 'git diff'
 # ==============================
 # Music Library Management
 # ==============================
-alias sync-local-music 'rsync -avh --progress ~/Music/ /mnt/mars/navidrome/Music/ | tee ~/syncmusic.log'
+alias sync-local-music 'rsync -avh --progress ~/Music/ /mnt/mars/navidrome/Music/ | tee ~/.local/state/syncmusic.log'
 alias naviscan 'docker restart navidrome && sleep 5 && docker exec navidrome /app/navidrome scan'
 alias naviscan-server "ssh do-navipi 'docker restart navidrome && sleep 5 && docker exec navidrome /app/navidrome scan'"
 alias naviscan-full-server "ssh do-navipi 'docker exec navidrome /app/navidrome scan --full'"
