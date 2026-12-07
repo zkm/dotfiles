@@ -30,6 +30,13 @@ alias c 'clear'
 # ==============================
 alias work 'cd ~/Documents/work/'
 alias dev 'cd ~/Developer/'
+# Drives (same as ~/.aliases.local)
+alias cdgibson 'cd /mnt/gibson'
+alias cdmars 'cd /mnt/mars'
+alias cdmercury 'cd /mnt/mercury'
+alias cdfelix 'cd /mnt/felix'
+alias cdgamedrive 'cd /mnt/gamedrive'
+alias docs 'cd /mnt/mars/Documents'
 # ".." already works through fish's implicit cd; "..." does not, so add it.
 abbr -a -- ... 'cd ../..'
 
@@ -132,7 +139,7 @@ alias gd 'git diff'
 # ==============================
 # Music Library Management
 # ==============================
-alias sync-local-music 'rsync -avh --progress ~/Music/ /mnt/mars/navidrome/Music/ | tee ~/syncmusic.log'
+alias sync-local-music 'rsync -avh --progress ~/Music/ /mnt/mars/navidrome/Music/ | tee ~/.local/state/syncmusic.log'
 alias naviscan 'docker restart navidrome && sleep 5 && docker exec navidrome /app/navidrome scan'
 alias naviscan-server "ssh do-navipi 'docker restart navidrome && sleep 5 && docker exec navidrome /app/navidrome scan'"
 alias naviscan-full-server "ssh do-navipi 'docker exec navidrome /app/navidrome scan --full'"
