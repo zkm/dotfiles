@@ -30,6 +30,13 @@ alias c 'clear'
 # ==============================
 alias work 'cd ~/Documents/work/'
 alias dev 'cd ~/Developer/'
+# Drives (same as ~/.aliases.local)
+alias cdgibson 'cd /mnt/gibson'
+alias cdmars 'cd /mnt/mars'
+alias cdmercury 'cd /mnt/mercury'
+alias cdfelix 'cd /mnt/felix'
+alias cdgamedrive 'cd /mnt/gamedrive'
+alias docs 'cd /mnt/mars/Documents'
 # ".." already works through fish's implicit cd; "..." does not, so add it.
 abbr -a -- ... 'cd ../..'
 
